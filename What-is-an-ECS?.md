@@ -1,6 +1,7 @@
 ## What is an ECS?
 Simply put, instead of having object which inherit traits and have built-in traits, an ECS has entities which are just ID's and components which can be attached to each entity.
 
+![](https://www.codeproject.com/KB/Articles/1216420/bh_comps.png)
 ## Why an ECS?
 Compared to OOP (Object oriented programming) here are the benefits:
 
