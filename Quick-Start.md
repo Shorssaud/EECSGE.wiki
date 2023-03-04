@@ -89,3 +89,5 @@ We then create a RenderWindow and a basic while loop allowing us to close it, an
 With all that you now have a basic use case of the EECSGE!
 
 Now that you know how to Copy and Paste, maybe you want to do a little more :)
+
+[**What Is an ECS?**](https://github.com/Shorssaud/EECSGE/wiki/What-is-an-ECS%3F)
